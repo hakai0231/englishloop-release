@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.0",
-  "url": "https://github.com/hakai0231/englishloop-release/releases/download/v6/englishloop.apk",
-  "notes": "답변 뒤 AI에게 추가 질문, 학습 달력"
+  "versionCode": 7,
+  "versionName": "0.3.1",
+  "url": "https://github.com/hakai0231/englishloop-release/releases/download/v7/englishloop.apk",
+  "notes": "F 시안 아이콘 적용: 주황색 바탕과 흰색 음성 파형"
 }
