@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.3.1",
-  "url": "https://github.com/hakai0231/englishloop-release/releases/download/v7/englishloop.apk",
-  "notes": "F 시안 아이콘 적용: 주황색 바탕과 흰색 음성 파형"
+  "versionCode": 8,
+  "versionName": "0.4.0",
+  "url": "https://github.com/hakai0231/englishloop-release/releases/download/v8/englishloop.apk",
+  "notes": "타이핑으로 다섯 번 대화한 뒤 GPT 교정을 받아 보세요. 대화 이어쓰기, 별도 말하기 탭, 표현 150개와 간격 복습을 추가했습니다."
 }
